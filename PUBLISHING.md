@@ -5,7 +5,7 @@ Repo GitHub là nguồn phát hành của plugin. Kỹ năng cá nhân và hồ 
 1. Sửa hướng dẫn trong `plugins/duhal-led-pcb/skills/duhal-led-pcb/`. Chuyển chọn lọc kinh nghiệm từ bản cá nhân; không chép đường dẫn máy, tên người, email, CAD hay tài liệu công ty vào gói công khai.
 2. Tăng cùng một version SemVer ở `plugins/duhal-led-pcb/plugin.json` và `plugins/duhal-led-pcb/.codex-plugin/plugin.json`.
 3. Chạy `python tools/package.py --version PHIEN_BAN_MOI`. Công cụ dựng `web/GUIDE.md` và `web/latest.json` từ nguồn chung, kiểm version, hash, JSON, liên kết nội bộ, dữ liệu cá nhân/tài liệu CAD và tạo ZIP/checksum trong `dist/`. Không sửa guide sinh tự động; sửa nguồn skill rồi dựng lại.
-4. Đọc diff rồi commit và push `main`. Chỉ phát hành sau yêu cầu/quyền phát hành phù hợp; cập nhật cục bộ chưa phải phát hành.
+4. Chạy `python tools/test_pcb_checks.py` và kiểm các ca hành vi liên quan; không ghi ca web chưa chạy thành đã đạt. Đọc diff rồi commit và push `main`. Chỉ phát hành sau yêu cầu/quyền phát hành phù hợp; cập nhật cục bộ chưa phải phát hành.
 5. Kiểm thêm `web/ACCEPTANCE.md`: web đọc được index và guide cùng version, nguồn không truy cập được phải báo rõ; CAD tùy chọn, không gán DRC từ ảnh. Chỉ ghi đã kiểm bằng tài khoản Free thật khi có ca chạy thật.
 6. Máy đã bật lịch sẽ fetch nhánh `main` và refresh plugin ở lần kiểm tra kế tiếp. Có thể chạy `Update.ps1` ngay để kiểm thử. Mở chat mới, thử các ca kiểm bên dưới.
 

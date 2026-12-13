@@ -13,7 +13,7 @@ def build_web():
     main = (SKILL / 'SKILL.md').read_text(encoding='utf8').split('---', 2)[2].strip()
     mode = (SKILL / 'references/web-mode.md').read_text(encoding='utf8').strip()
     source_files = {}
-    for path in sorted(SKILL.rglob('*.md')):
+    for path in sorted(p for p in SKILL.rglob('*') if p.is_file() and p.suffix in {'.md', '.py'}):
         rel = path.relative_to(ROOT).as_posix()
         source_files[rel] = hashlib.sha256(path.read_text(encoding='utf8').encode('utf8')).hexdigest()
 

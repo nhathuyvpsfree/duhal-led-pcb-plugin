@@ -16,6 +16,10 @@ Hỏi người dùng có bản cơ khí, hình thấu kính hoặc mẫu đã đ
 4. Lấy yêu cầu đích: số LED, cách mắc, chip, driver, thông số khe/vít và phạm vi được thay. Nếu người dùng đã nói chỉ thay chip/đường đi thì giữ cơ khí; không hỏi lại điều đó trừ khi hình học gây xung đột hoặc có nhiều outline để chọn.
 5. Dữ liệu nào đọc được rõ thì dùng, dữ liệu nào còn thiếu thì hỏi. Đặc biệt đường kính lỗ không cho biết đường kính đầu vít/long đen; lỗ ra dây không tự cho biết số/cực/kích thước pad nguồn; file cũ không tự cho biết driver và tiêu chuẩn mới.
 
+## Nhận dạng biến thể trước khi hỏi
+
+Nếu file có x2/nhiều cụm, kênh màu, mạch DOB, ký hiệu L/N, footprint bị phá block hoặc tên/thư mục/nhãn không khớp, đọc [câu hỏi theo cấu trúc board](board-variants.md). Xác định một board hay cả bộ sản phẩm, cách nối giữa các module, mạng LED riêng hay cả mạch nguồn, và nguồn dữ liệu được duyệt. Không tự nhân số chip, đổi điện áp hoặc kế thừa một mẫu cũ.
+
 ## Các trường cần làm rõ
 
 | Nhóm | Thông tin cần có | Cách hỏi khi còn thiếu |

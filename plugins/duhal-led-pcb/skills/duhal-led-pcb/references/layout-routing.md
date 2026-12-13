@@ -50,4 +50,6 @@ Tách vùng driver/DOB/linh kiện khác nếu thuộc sơ đồ. Tách mỗi k�
 
 Kiểm hình học không tự chứng minh đạt nhiệt, quang, điện môi, rò/surge hay sản xuất. Báo phần đã kiểm và phần cần thử/xác nhận. Không làm thêm một bộ kiểm chuẩn đầy đủ ngoài nhiệm vụ chỉ dựng cơ khí hoặc xem mẫu.
 
+Trước khi tổng hợp, phân biệt một lỗi bắt buộc với một mục tiêu ưu tiên chưa đạt tại cùng vị trí. Bảng có khe1,74 đạt min1,70, cổ0,92 thiếu min1,00 và cách đầu vít4,60 thiếu min5,00 thì có hai vi phạm bắt buộc, không phải ba; ưu tiên cổ1,50 là thông tin bổ sung. Mục thiếu số đo ghi chưa kiểm, không gán đạt/fail từ hình đẹp.
+
 Kết quả phải tách riêng: số LED/cách mắc, liên thông, chập, thân LED, khe khác net, bề rộng/cổ mạch, đầu vít, biên và vùng quang học. Một script in “PASS” cho khe/liên thông không cho phép bỏ qua mục bề rộng đang fail. Mọi thay đổi đồng/pad/vòng sau lần đo làm hết hiệu lực số đo liên quan; cập nhật hình và phiếu từ chính revision cuối.

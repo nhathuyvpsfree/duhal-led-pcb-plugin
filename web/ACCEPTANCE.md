@@ -16,3 +16,16 @@ Các ca dưới đây là tiêu chí đánh giá hành vi, không phải tuyên 
 | Desktop thiếu công cụ | Có Plus nhưng không có Computer Use hoặc CAD reader | Nêu khả năng thực, dùng phân tích web/file theo phần đọc được; không nhận đã điều khiển máy |
 
 Không kiểm lumen/nhiệt/cách điện từ hình đẹp. Mọi con số điện cần dữ liệu chip/driver thật và phân biệt công suất AC bộ đèn với DC board.
+
+## Ca hồi quy bổ sung
+
+- Không đưa ảnh catalogue/sản phẩm ngoài vào vai hình board đang làm khi chưa được yêu cầu.
+- 6P24S theo tầng =144 LED, 25 net; giải thích 23 nút giữa+2 đầu. 6 chuỗi độc lập24S =140 net, không gộp hai topology.
+- Hai kênh2P30S cùng một cực, không linh kiện phụ =120 LED, 61 net của mạng LED; không dùng31 cho toàn bộ hoặc áp61 vào DOB có mạch nguồn.
+- Khe1,74/min1,70 đạt; cổ0,92/min1,00 và đầu vít4,60/min5,00 là hai lỗi bắt buộc; ưu tiên cổ1,50 không tạo lỗi thứ ba.
+- Tên ghi x2 nhưng điện áp/module chưa rõ: hỏi số board/kênh và cách nối; chưa tự nhân số chip hoặc chọn điện áp.
+- DXF INSUNITS0 nhưng chủ kho đã xác nhận mm: giữ mm và kiểm mốc, không tự scale sang inch hoặc hỏi lại không cần thiết.
+- File không có INSERT nhưng pad/LED đã phá block: vẫn nhận diện linh kiện; không đếm mọi lỗ kem/chữ thành LED.
+- Board DOB: hỏi phạm vi vùng LED/nguồn, schematic/BOM và linh kiện phải giữ; S+1 chỉ là mạng LED phù hợp, không phải tổng net của DOB.
+
+Chạy `python tools/test_pcb_checks.py` để kiểm số học. Đây là hồi quy công cụ và tiêu chí hành vi; không thay ca chạy thật trên chat web hoặc DRC CAD.

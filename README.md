@@ -83,6 +83,15 @@ Lệnh chỉ bỏ tác vụ cập nhật của người dùng hiện tại. Mu�
 - TOP được thể hiện bằng đường bao đỏ không tô đặc; đồng thực phải đủ rộng, ôm đúng A/K và không xuyên LED.
 - Bản chỉ đạt khe nhưng chưa đạt cổ mạch vẫn phải ghi chưa đạt. Thay đổi khó ảnh hưởng bố trí/tiêu chuẩn cần hỏi chủ dự án trước.
 
+## Bản 1.2.0 bổ sung gì?
+
+- Hỏi đúng phạm vi một PCB/module/kênh/cả đèn; giải quyết x2 và mâu thuẫn tên/nhãn/hình học.
+- Thêm đầu vào cho DOB/driver tích hợp, chip5050, footprint cũ/phá block/lật, stencil và lớp cơ khí không đặt tên OUTLINE.
+- Sửa cách đếm net, tách vi phạm bắt buộc khỏi mục tiêu ưu tiên và chưa kiểm; kèm công cụ số học có ca hồi quy.
+- Chế độ web không tự chèn ảnh sản phẩm bên ngoài; dùng bảng gọn và giữ phạm vi bằng chứng thật.
+
+Các bản vẽ đã khảo sát được giữ riêng tại máy chủ dự án; repo chỉ nhận các nguyên tắc tổng quát. Xem [câu hỏi theo cấu trúc board](plugins/duhal-led-pcb/skills/duhal-led-pcb/references/board-variants.md).
+
 ## Duy trì và phát hành
 
 Nguồn kỹ năng công khai nằm trong `plugins/duhal-led-pcb/skills/duhal-led-pcb/`. Xem [PUBLISHING.md](PUBLISHING.md). Sửa skill riêng trên máy không tự đẩy lên GitHub. Người duy trì cập nhật bản công khai, kiểm tra, tăng version và push nhánh `main`; máy đã bật tự cập nhật sẽ nhận bản phát hành đó vào lần kiểm tra kế tiếp.

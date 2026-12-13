@@ -69,6 +69,13 @@ Kiểm các trạng thái người dùng yêu cầu: bật kênh1 chỉ nhóm1 s
 
 ## Netlist để đi mạch và kiểm tra
 
+Đếm nút điện sau khi hợp các đầu cùng net, không đếm số pad, số thanh biên TOP hay số polyline. Với kiểu tầng đơn thuần: S+1 = (S−1 nút giữa) + 2 đầu nguồn. Ví dụ 24 tầng: 23+2=25; cách khác là 2×24 đầu tầng trừ 23 cặp nối chung =25. Mỗi nút giữa chính là K tầng k và A tầng k+1. Với P chuỗi S LED độc lập chỉ chung đầu/cuối, có 2+P×(S−1) net, không phải S+1 khi P>1 và S>1.
+
+Với C kênh giống nhau, mỗi kênh S tầng, không có linh kiện phụ: hai đầu riêng thì C×(S+1); chỉ chung một cực thì C×S+1; chung cả hai đầu thì 2+C×(S−1). Chỉ áp khi cách nối giữa kênh đã rõ; không tự nối chung output của driver độc lập. Sơ đồ DOB, linh kiện phụ hoặc các kênh không đều phải đếm theo schematic thật.
+
+Muốn kiểm số học có thể dùng [pcb_checks.py](../scripts/pcb_checks.py). JSON cần khai rõ `arrangement: parallel-stages` hoặc `parallel-strings`, P, S, số kênh và cực chung. Kết quả chỉ tính mạng LED lý tưởng, không khẳng định topology/liên thông đã đúng trên CAD.
+
+
 Với kiểu tầng, đặt S+1 net n0…nS; tầng s có P LED từ n(s−1) sang ns. Nguồn+ ở n0, nguồn− ở nS. Tên net không được trùng nghĩa giữa các kênh riêng, trừ net cực chung đã chốt.
 
 Với kiểu chuỗi, nút giữa phải mang cả số chuỗi và vị trí; chỉ nối chung hai đầu được yêu cầu. Với mạch có linh kiện phụ, sinh netlist theo sơ đồ thực, không dùng S+1 làm tổng net bắt buộc.

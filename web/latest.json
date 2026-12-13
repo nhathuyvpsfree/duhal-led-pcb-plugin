@@ -1,20 +1,22 @@
 {
   "schema_version": 1,
   "plugin": "duhal-led-pcb",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "guide_url": "https://raw.githubusercontent.com/nhathuyvpsfree/duhal-led-pcb-plugin/main/web/GUIDE.md",
   "guide_page_url": "https://github.com/nhathuyvpsfree/duhal-led-pcb-plugin/blob/main/web/GUIDE.md",
-  "guide_sha256": "c12976e10bf230fb8e60fd04dc70aacba9fbc6b8465025b5f143b12b134e80ec",
+  "guide_sha256": "36ff0028c9698ea1c066f40c6a2dbbcab3b047ff1c4eca2ff926a583c35e8368",
   "source_hash_format": "UTF-8 text with LF newlines, matching the published GitHub source",
   "source_files": {
-    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/design-intake.md": "67825b2a439f1d8e67422d92e1dff5331c605fc9340342ef8482eac2a7106cd8",
-    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/footprint-library.md": "71ee04a2be9e02156e081aa474aca2d74952a726d74c671a70541a403cb54b98",
-    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/layout-routing.md": "f9fe3a533a6e5e2e35b9059c0b92acdab746da99f6ac837e14fe0088c8be647e",
-    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/led-connections.md": "0a08b46cf1c151864c93e7b3d1d0819739e1cebd2db546ef21fae4b4f9f2571b",
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/board-variants.md": "b524bc496d59c6d676016d73095d606dc448e6bd1f7aea6b118075f9eb9e1230",
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/design-intake.md": "5b4d6f9130a3b54b49102714977b0cd457153ba3d565415375418dbe974b6e5f",
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/footprint-library.md": "e30c579a0b1f8ecc3e149d8cd081f8a644e12751d2dd2d398c9111a5cd2a2216",
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/layout-routing.md": "cca0caa13608ff429a71c75a4143cf90f752f0cbc86f934505b6effd7dfe68cd",
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/led-connections.md": "810f0a74cc647e84740015fe3f718e5e4da0bcc37d10e6653cc9d6525001b89d",
     "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/plugin-updates.md": "20e3c523a842d34d51cf38673b6a36222d51fe2a93911df8c52a5c0636a39957",
     "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/top-copper-and-neck-checks.md": "773590539951c11046372efd1e1c24a8961fd41ede371f2fb40bce87c2df8587",
-    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/web-mode.md": "e4067d3163709262c3b731958441fe81a72d9eda711201c975f8131acd7d04b7",
-    "plugins/duhal-led-pcb/skills/duhal-led-pcb/SKILL.md": "ffb064f7e67fc6c2b108a250ad617e9620303cc0b3cb558a21993b8b9c0c227e"
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/references/web-mode.md": "b42747a9ecf5c7d5139b965b29973f4753a33b2bf0bfacff18dca591c1d39a9f",
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/scripts/pcb_checks.py": "c16daa5a249a7dddad8c7f0d4080043431f17bcb385b8b0f22a0e64f75471cf5",
+    "plugins/duhal-led-pcb/skills/duhal-led-pcb/SKILL.md": "726c74b1cd518d0e65ebe25597f4caf2893763f18f1866a5769864227eedaa63"
   },
   "update_policy": "Read this index and the guide at the start of each web PCB task. This does not install or background-update a web plugin.",
   "on_unavailable": "Report inaccessible, partial or inconsistent source. Ask for the guide or permission to use other knowledge before claiming to follow the current published guide."

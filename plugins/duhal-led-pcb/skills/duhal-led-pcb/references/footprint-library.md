@@ -17,6 +17,12 @@ Nếu dùng đúng thư viện DUHAL đã được chủ dự án xác nhận: t
 
 STOP_DRL có thể là lỗi gõ của SPTOP_DRL; kiểm file và hỏi khi chưa rõ, không tự đổi tên lớp. File dùng GLOBAL_LAYER/CU/DONG phải đọc hình để xác định chức năng. Màu có thể bị override.
 
+## Khi file tham khảo dùng footprint khác
+
+File cũ có thể dùng block đời khác, scale âm/lật hoặc đã phá block hoàn toàn. Đọc hình pad/dấu cực và phép biến đổi thật; hỏi giữ footprint hiện hành hay đổi sang bản chuẩn đích. Không thay footprint cũ chỉ dựa vào tên package. Với 5050, xác nhận số pad/die, điện áp thực và cực tính; số cửa SPTOP_DRL trên mỗi pad có thể nhiều hơn một.
+
+Không đếm hình chữ/logo, PLACE_OUTLINE, cửa mask hoặc aperture kem thành LED. SMTOP/TOP có thể chứa chữ và đối tượng không thuộc footprint; GLOBAL_LAYER/lớp0 có thể chứa cơ khí. Lớp TOP đang có chữ/SPLINE/biên hở cần được hiểu trước khi tính đồng, không tự chuyển lớp/đóng biên rồi xem là nguyên bản.
+
 ## Pad nguồn
 
 Phân biệt kích thước toàn footprint, mảng đồng TOP, từng cửa hàn SMTOP và lỗ kem. Với yêu cầu4×6 mm, hỏi rõ là toàn footprint hay mỗi ô, một ô liền hay hai ô trên–dưới. Ví dụ toàn footprint4×6 có thể chứa hai ô4×1,5; không tự coi mỗi ô là4×6.

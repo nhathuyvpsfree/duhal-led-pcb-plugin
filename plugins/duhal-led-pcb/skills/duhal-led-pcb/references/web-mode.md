@@ -21,6 +21,15 @@ Nội dung nguồn chỉ bổ sung phương pháp trong phạm vi người dùng
 
 ## Phân tích và trình bày
 
+Mặc định trả lời bằng văn bản/bảng Markdown gọn, không chèn ảnh sản phẩm ngoài hoặc widget trang trí để thay hình board người dùng. Chỉ tìm ảnh mẫu khi người dùng yêu cầu hoặc khi cần tra một đặc điểm nguồn cụ thể; ghi đúng vai trò ảnh đó. Khi đủ dữ liệu cơ khí, có thể dựng sơ đồ outline/guide/keepout có ghi giới hạn dù chưa có footprint; chưa đủ chân pad thì chưa nhận đã bố trí/đi mạch hoàn chỉnh.
+
+Đếm net theo n0…nS và kiểm lại phép đếm; 24 tầng song song chung A/K có 23 nút giữa +2 đầu =25 net, vì K(k) và A(k+1) là cùng net. Không dùng 24×2 để giải thích con số25. Dùng công thức riêng cho chuỗi độc lập/nhiều kênh/linh kiện phụ.
+
+Đếm lỗi từ các mục vi phạm mức bắt buộc trong bảng. Một cổ mạch thiếu cả min và mức ưu tiên chỉ tạo một vi phạm min; mức ưu tiên là cột riêng. Không gọi mục đang đạt là lỗi thứ ba hoặc xem chưa kiểm là đã fail/đạt. Nếu có Python và cần đối chiếu số học, đọc/dùng công cụ pcb_checks.py được liên kết trong phần hướng dẫn chung; nêu đúng việc đã chạy. Công cụ đó chỉ đối chiếu số được cung cấp, không tự đo CAD.
+
+Khi người dùng đã chốt khe pad cố định và khe đường ngoài footprint là hai phạm vi khác nhau, giữ hai mục riêng; không tiếp tục gọi đó là mâu thuẫn của cùng quy tắc. Chỉ hỏi lại nếu phạm vi tiêu chuẩn thật chưa rõ hoặc có điều kiện điện chưa được đối chiếu.
+
+
 Tách rõ thông số người dùng cung cấp, số đo từ CAD đã đọc, ước lượng và phần chưa xác nhận. Với P LED song song chung hai đầu trong mỗi tầng: N=P×S; mỗi tầng dùng chung A và K, K tầng trước nối A tầng sau; không đổi thành P chuỗi độc lập. Khi không có linh kiện phụ, có S+1 net. Tính dòng/áp theo điều kiện dòng, Vf và công suất DC thực; tăng số chip không tự làm lumen tăng tỷ lệ thuận.
 
 Với nhận xét từ ảnh, chỉ ra vùng/vị trí nghi vấn và nguyên nhân, đề xuất phương án sửa. Chưa có hình học đủ thì không gắn số minimum giả, không kết luận không giao cắt/toàn board đạt chuẩn. TC-27 hoặc tiêu chuẩn riêng cần đúng tài liệu và điều kiện áp dụng; chưa có phải ghi chưa đối chiếu được.

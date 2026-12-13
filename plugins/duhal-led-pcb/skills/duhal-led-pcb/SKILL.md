@@ -31,6 +31,7 @@ Khi thiếu dữ liệu, tiếp tục khảo sát/phân tích độc lập. Chư
 ## Chọn tài liệu theo việc cần làm
 
 - Đầu vào cho cả hai luồng: [design-intake.md](references/design-intake.md).
+- Nhiều module/kênh, DOB/driver tích hợp, nhãn mâu thuẫn hoặc CAD đã phá block: [câu hỏi theo cấu trúc board](references/board-variants.md).
 - Xác định/đề xuất cách mắc, P/S, kênh và nguồn: [cách mắc LED](references/led-connections.md). Hai mạch có cùng số LED và cùng nhãn P/S chưa chắc cùng topology.
 - Chọn block và nhận diện lớp trong thư viện DUHAL: [footprint-library.md](references/footprint-library.md). Trong thư viện đã chốt, 2835 dùng OSRAM2835_V4, 5050 dùng OSRAM_S8_5050_V3; vẫn hỏi đúng chip và dùng footprint riêng nếu dự án cung cấp/yêu cầu.
 - Bố trí, đi mạch, kiểm và xuất: [layout-routing.md](references/layout-routing.md).
@@ -57,6 +58,16 @@ Gói công khai chỉ cung cấp quy trình và tài liệu phương pháp. Ngư
 Người dùng yêu cầu được tham khảo trước khi chốt các thay đổi khó. Đưa vị trí, số đo chưa đạt, phương án sửa cụ thể và ảnh đánh dấu khi hữu ích; hỏi trước khi tự đổi P/S, footprint LED, vòng/guide hoặc vị trí đã giữ, hay hạ yêu cầu khoảng cách/bề rộng. Tiếp tục các phần độc lập trong lúc chờ. Chỉnh đường trong phạm vi đã giao, đo/kiểm, tạo bản thử và xuất hình không cần một lần xin phép mới.
 
 Giữ lựa chọn đã duyệt và phạm vi của chúng; không hỏi lại. Cho phép giảm vùng vít tới một bán kính chỉ áp dụng trong dự án đó; quyền giảm kích thước không tự chứng minh đạt TC-27. “Tạm ổn” về hình xem trước không biến số đo chưa đạt thành đạt và không tự duyệt một đề xuất dịch vòng còn đang hỏi.
+
+## Tính và tổng hợp kết quả nhất quán
+
+Với S tầng, mỗi tầng P LED song song chung A/K, mạng LED đơn thuần có S+1 net: S−1 nút giữa và hai đầu nguồn. K tầng k là cùng net với A tầng k+1, không đếm lại. Với 24 tầng: 23+2=25, hoặc 48 đầu tầng trừ 23 nối chung =25; không giải thích 25 bằng phép nhân 24×2. Nhiều chuỗi độc lập hoặc mạch DOB dùng sơ đồ thực và [tài liệu cách mắc](references/led-connections.md), không áp S+1 cho toàn mạch nguồn.
+
+Có Python thì có thể dùng [pcb_checks.py](scripts/pcb_checks.py) để đối chiếu phép đếm net và bảng số đo được cung cấp; nếu không có, ghi công thức và tự kiểm từng phép tính. Đây không phải công cụ đọc CAD hay DRC. Không nhận đã chạy script khi chỉ đọc công thức.
+
+Tách **vi phạm mức bắt buộc**, **chưa đạt mục tiêu ưu tiên** và **chưa kiểm**. Mỗi vị trí/đại lượng đo chỉ tính một lần vào số vi phạm bắt buộc; cổ 0,92 mm so với min1,0 và ưu tiên1,5 là một vi phạm min, không phải hai lỗi bắt buộc. Dòng đạt không được gọi là lỗi chỉ vì muốn có thêm dự phòng. Kiểm số lỗi tổng hợp khớp bảng trước bàn giao; không làm tròn 1,696 thành đạt1,700.
+
+Không tự chèn ảnh sản phẩm/catalogue lên mạng vào báo cáo board đang làm. Dùng ảnh người dùng hoặc hình dựng từ dữ liệu hiện tại; nếu người dùng yêu cầu tìm mẫu thì phân biệt rõ mẫu tham khảo với board của họ. Mặc định bảng kỹ thuật dùng Markdown gọn, trình bày số liệu và giả thiết rõ ràng.
 
 ## Tiến hành và bàn giao
 
