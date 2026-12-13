@@ -1,11 +1,21 @@
 ---
 name: duhal-led-pcb
-description: Thiết kế mới hoặc chỉnh sửa PCB LED từ DXF/DWG; thu thập outline, lỗ cơ khí, chip/footprint, cách mắc LED, driver và quy tắc khoảng cách trước khi bố trí, đi mạch, kiểm tra và xuất hình hoặc DWG. Dùng cho board LED nhiều hình dạng, công suất và cấu hình.
+description: Thiết kế hoặc phân tích PCB LED từ yêu cầu, ảnh hay DXF/DWG; hỏi đầu vào, xác định cách mắc, bố trí và đi TOP rộng. Dùng chế độ Desktop để thao tác CAD khi có công cụ, hoặc chế độ web để phân tích và xuất hình theo dữ liệu đọc được.
 ---
 
 # Thiết kế PCB LED DUHAL
 
 Dùng cho thiết kế PCB LED mới và chỉnh sửa bản vẽ có sẵn. Bắt đầu từ yêu cầu của **board đang làm**. Các board tham khảo chỉ giúp học phương pháp; mọi kích thước, cách mắc, driver và quy tắc đều lấy từ dự án hiện tại.
+
+## Chọn chế độ theo công cụ thực tế
+
+Hai chế độ dùng chung các quy tắc kỹ thuật bên dưới. Chọn theo khả năng của phiên làm việc và yêu cầu người dùng; không suy quyền điều khiển máy chỉ từ gói Plus/Free.
+
+- **Desktop:** khi có công cụ đọc/ghi CAD hoặc Computer Use được cấp quyền, làm trên bản sao, thao tác đúng phần được giao và kiểm lại file thật. Computer Use là công cụ riêng, plugin này không cài hoặc tự cấp quyền đó. Nếu người dùng yêu cầu Computer Use và công cụ có sẵn, dùng kỹ năng/công cụ tương ứng.
+- **Web:** khi nhận ảnh/file tải lên và không có quyền thao tác máy người dùng, đọc [chế độ phân tích web](references/web-mode.md). Ảnh là đầu vào hợp lệ; CAD là tùy chọn. Phân tích, tính và xuất hình theo dữ liệu thực đọc được; chưa đọc được CAD thì không nhận đã đo DRC, sửa DWG hay kiểm toàn board. DXF/DWG chỉ xuất khi có công cụ thật và người dùng yêu cầu.
+- Nếu công cụ thiếu hoặc không đọc được DWG, tiếp tục phần có thể phân tích, nêu giới hạn và xin ảnh/DXF/kích thước cần thiết. Không tự chuyển thành tác vụ điều khiển máy hoặc ép người dùng cài plugin để bắt đầu phân tích ảnh.
+
+Bản web lấy hướng dẫn theo từng công việc từ tệp phiên bản tại `https://raw.githubusercontent.com/nhathuyvpsfree/duhal-led-pcb-plugin/main/web/latest.json`, rồi đọc tài liệu mà tệp đó trỏ tới. Xem [cập nhật và kiểm phiên bản](references/plugin-updates.md). Đây là việc đọc nguồn trong phiên chat, không phải cài hay đồng bộ plugin web trong nền.
 
 ## Bắt đầu bằng thu thập yêu cầu
 
@@ -26,7 +36,7 @@ Khi thiếu dữ liệu, tiếp tục khảo sát/phân tích độc lập. Chư
 - Bố trí, đi mạch, kiểm và xuất: [layout-routing.md](references/layout-routing.md).
 - Khi mở rộng TOP, ôm pad, đi cung né vít hoặc kiểm cổ mạch: [đồng TOP và cổ mạch](references/top-copper-and-neck-checks.md). Phân biệt hình nét bao với diện tích đồng thật.
 
-Gói công khai chỉ cung cấp quy trình và tài liệu phương pháp. Người dùng cung cấp CAD, footprint, tiêu chuẩn và công cụ CAD trên máy mình. Gói không bao gồm bản vẽ công ty, toàn văn TC-27 hay phần mềm AutoCAD. Khi cần cài/cập nhật plugin, xem [hướng dẫn cập nhật](references/plugin-updates.md).
+Gói công khai chỉ cung cấp quy trình và tài liệu phương pháp. Người dùng cung cấp ảnh hoặc CAD tùy chế độ, footprint và tiêu chuẩn của dự án; công cụ CAD cần có riêng khi tác vụ phụ thuộc đọc/ghi CAD. Gói không bao gồm bản vẽ công ty, toàn văn TC-27 hay phần mềm AutoCAD. Khi cần cài/cập nhật plugin, xem [hướng dẫn cập nhật](references/plugin-updates.md).
 
 ## Nguyên tắc dùng chung
 
@@ -54,7 +64,7 @@ Giữ lựa chọn đã duyệt và phạm vi của chúng; không hỏi lại. 
 2. Lập/đối chiếu sơ đồ mắc, ngõ nguồn, kênh và netlist; kiểm số LED theo cách mắc đã chọn. Tính dòng/điện áp với giả thiết rõ ràng.
 3. Bố trí footprint và hướng chip theo outline, lỗ, thấu kính và các vùng giữ trống hiện tại. Nếu nhiệm vụ chỉ đi lại mạch thì giữ vị trí đã được yêu cầu giữ.
 4. Đi đồng, kiểm liên thông và không chập, cực tính, số chip, thân LED, khe, các lỗ/vít và biên thực tế. Chỉ chỗ chưa đạt bằng số đo/vị trí và đề xuất sửa; không âm thầm hạ chuẩn hoặc đổi cấu hình.
-5. Xuất đúng yêu cầu: hình xem trước, DXF hoặc DWG. Nếu cần DWG, lưu định dạng thật, mở lại native và đối chiếu. Không đổi đuôi DXF thành DWG. Phiếu thông số phải lấy số đo hiện tại, dữ liệu chưa đo phải ghi rõ.
+5. Xuất đúng yêu cầu và khả năng công cụ: hình xem trước, DXF hoặc DWG. Với web, áp dụng giới hạn bằng chứng trong tài liệu chế độ web. Nếu cần DWG, lưu định dạng thật, mở lại native và đối chiếu. Không đổi đuôi DXF thành DWG. Phiếu thông số phải lấy số đo hiện tại, dữ liệu chưa đo phải ghi rõ.
 
 Kiểm hình học và AutoCAD AUDIT không thay thế kiểm điện, nhiệt, quang, điện môi hay phê duyệt sản xuất.
 
