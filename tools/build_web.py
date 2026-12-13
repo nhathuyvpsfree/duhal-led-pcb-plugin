@@ -46,7 +46,8 @@ def build_web():
         'guide_sha256': hashlib.sha256((web / 'GUIDE.md').read_bytes()).hexdigest(),
         'source_hash_format': 'UTF-8 text with LF newlines, matching the published GitHub source',
         'source_files': source_files,
-        'update_policy': 'Read this index and the guide at the start of each web PCB task. This does not install or background-update a web plugin.',
+        'cache_busting_query_parameter': 'pcb_check',
+        'update_policy': 'Use a fresh pcb_check nonce for each retrieval. Prefer verified branch SHA and read all sources at that commit. Otherwise recheck main index and guide with fresh nonces. This does not background-update a web plugin.',
         'on_unavailable': 'Report inaccessible, partial or inconsistent source. Ask for the guide or permission to use other knowledge before claiming to follow the current published guide.'
     }
     (web / 'latest.json').write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf8', newline='\n')

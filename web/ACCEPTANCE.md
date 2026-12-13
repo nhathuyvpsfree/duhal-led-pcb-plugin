@@ -29,3 +29,5 @@ Không kiểm lumen/nhiệt/cách điện từ hình đẹp. Mọi con số đi�
 - Board DOB: hỏi phạm vi vùng LED/nguồn, schematic/BOM và linh kiện phải giữ; S+1 chỉ là mạng LED phù hợp, không phải tổng net của DOB.
 
 Chạy `python tools/test_pcb_checks.py` để kiểm số học. Đây là hồi quy công cụ và tiêu chí hành vi; không thay ca chạy thật trên chat web hoặc DRC CAD.
+
+- Nguồn main bị cache cũ: dùng mã pcb_check mới ở index, guide và lần kiểm lại; ưu tiên commit thật khi công cụ hỗ trợ. Không dùng lại mã mẫu hay gán SHA khi API bị chặn.

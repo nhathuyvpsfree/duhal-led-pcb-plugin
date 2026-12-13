@@ -12,7 +12,7 @@ Nút làm mới danh sách không phải bằng chứng đã lấy commit Git m�
 
 Không cần chạy bộ cài hay nhập plugin ZIP để dùng quy trình đọc hướng dẫn theo từng việc. Người dùng dán câu lệnh ở `https://github.com/nhathuyvpsfree/duhal-led-pcb-plugin/blob/main/web/START.md` vào chat có khả năng truy cập web, rồi gửi ảnh/thông số và CAD tùy chọn.
 
-Mở `https://raw.githubusercontent.com/nhathuyvpsfree/duhal-led-pcb-plugin/main/web/latest.json`, đọc guide mà JSON công bố, đối chiếu version và áp dụng [chế độ web](web-mode.md). Nếu thiếu truy cập mạng, đọc chưa đủ hoặc nguồn bất nhất, báo rõ và hỏi trước khi dùng bản cũ/kiến thức chung. Cơ chế này không cập nhật plugin web trong nền, không tự thay ngữ cảnh chat cũ và không cấp thêm hạn mức/công cụ.
+Mở `https://raw.githubusercontent.com/nhathuyvpsfree/duhal-led-pcb-plugin/main/web/latest.json` kèm tham số `pcb_check` mới cho mỗi lần kiểm, đọc guide bằng cùng commit đã xác minh hoặc URL guide kèm tham số mới, đối chiếu version và áp dụng [chế độ web](web-mode.md). Nếu thiếu truy cập mạng, đọc chưa đủ hoặc nguồn bất nhất, báo rõ và hỏi trước khi dùng bản cũ/kiến thức chung. Cơ chế này không cập nhật plugin web trong nền, không tự thay ngữ cảnh chat cũ và không cấp thêm hạn mức/công cụ.
 
 ## Duy trì nguồn công khai
 

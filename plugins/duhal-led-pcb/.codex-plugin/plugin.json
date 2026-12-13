@@ -1,6 +1,6 @@
 {
   "name": "duhal-led-pcb",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "PCB LED hai chế độ: Desktop thao tác CAD; web phân tích ảnh/file theo hướng dẫn cập nhật từ GitHub.",
   "skills": "./skills/",
   "interface": {

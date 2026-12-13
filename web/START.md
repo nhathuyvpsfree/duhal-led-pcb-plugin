@@ -8,7 +8,9 @@ Dùng quy trình DUHAL PCB LED ở chế độ WEB để hỗ trợ tôi phân t
 Trước khi phân tích, hãy mở và đọc nội dung thật của:
 https://raw.githubusercontent.com/nhathuyvpsfree/duhal-led-pcb-plugin/main/web/latest.json
 
-Lấy version và guide_url trong JSON, mở và đọc đầy đủ hướng dẫn tại guide_url (hoặc guide_page_url nếu raw bị chặn), đối chiếu phiên bản giữa hai tài liệu rồi kiểm lại JSON trước khi bắt đầu. Nếu đọc thêm tài liệu kỹ thuật được liên kết, dùng đúng nguồn của bộ hướng dẫn. Báo phiên bản và liên kết đã đọc; chỉ nhận đã kiểm SHA-256 nếu có công cụ kiểm byte gốc thật.
+Hãy tự tạo một mã kiểm mới cho mỗi lần lấy nguồn và thêm `?pcb_check=<mã mới>` vào URL thực ở trên; không gửi nguyên placeholder và không dùng lại mã mẫu cố định. Cách này giảm nguy cơ công cụ web trả bản cũ từ cache. Nếu có công cụ lấy SHA nhánh main, đọc toàn bộ hướng dẫn từ cùng commit đó; nếu không có, không tự gán SHA hoặc ép đăng nhập.
+
+Lấy version và guide_url trong JSON, mở và đọc đầy đủ hướng dẫn tại guide_url (hoặc guide_page_url nếu raw bị chặn), đối chiếu phiên bản giữa hai tài liệu rồi kiểm lại JSON bằng một mã kiểm mới khác trước khi bắt đầu. Nếu chưa có commit, URL guide và tài liệu bổ sung cũng cần mã kiểm mới. Nếu đọc thêm tài liệu kỹ thuật được liên kết, dùng đúng nguồn của bộ hướng dẫn. Báo phiên bản và liên kết đã đọc; chỉ nhận đã kiểm SHA-256 nếu có công cụ kiểm byte gốc thật.
 
 Nếu raw không mở được, thử bản JSON tại:
 https://github.com/nhathuyvpsfree/duhal-led-pcb-plugin/blob/main/web/latest.json

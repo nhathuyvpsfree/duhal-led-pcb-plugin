@@ -15,7 +15,7 @@ Hai chế độ dùng chung các quy tắc kỹ thuật bên dưới. Chọn the
 - **Web:** khi nhận ảnh/file tải lên và không có quyền thao tác máy người dùng, đọc [chế độ phân tích web](references/web-mode.md). Ảnh là đầu vào hợp lệ; CAD là tùy chọn. Phân tích, tính và xuất hình theo dữ liệu thực đọc được; chưa đọc được CAD thì không nhận đã đo DRC, sửa DWG hay kiểm toàn board. DXF/DWG chỉ xuất khi có công cụ thật và người dùng yêu cầu.
 - Nếu công cụ thiếu hoặc không đọc được DWG, tiếp tục phần có thể phân tích, nêu giới hạn và xin ảnh/DXF/kích thước cần thiết. Không tự chuyển thành tác vụ điều khiển máy hoặc ép người dùng cài plugin để bắt đầu phân tích ảnh.
 
-Bản web lấy hướng dẫn theo từng công việc từ tệp phiên bản tại `https://raw.githubusercontent.com/nhathuyvpsfree/duhal-led-pcb-plugin/main/web/latest.json`, rồi đọc tài liệu mà tệp đó trỏ tới. Xem [cập nhật và kiểm phiên bản](references/plugin-updates.md). Đây là việc đọc nguồn trong phiên chat, không phải cài hay đồng bộ plugin web trong nền.
+Bản web lấy hướng dẫn theo từng công việc từ tệp phiên bản tại `https://raw.githubusercontent.com/nhathuyvpsfree/duhal-led-pcb-plugin/main/web/latest.json`, kèm tham số `pcb_check` mới mỗi lần để giảm lỗi cache, rồi đọc tài liệu mà tệp đó trỏ tới; ưu tiên cùng commit nếu có công cụ lấy SHA. Xem [cập nhật và kiểm phiên bản](references/plugin-updates.md). Đây là việc đọc nguồn trong phiên chat, không phải cài hay đồng bộ plugin web trong nền.
 
 ## Bắt đầu bằng thu thập yêu cầu
 
