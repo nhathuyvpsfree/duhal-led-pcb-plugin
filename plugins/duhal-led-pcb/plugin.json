@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "duhal-led-pcb",
+  "version": "1.0.0",
+  "description": "Thiết kế PCB LED: hỏi đầu vào, đi TOP rộng ôm pad, kiểm khe và cổ mạch.",
+  "repository": "https://github.com/nhathuyvpsfree/duhal-led-pcb-plugin",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DUHAL PCB LED",
+        "shortDescription": "Bố trí LED và đi TOP theo yêu cầu dự án",
+        "developerName": "nhathuyvpsfree",
+        "category": "Productivity"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Duy trì bản chia sẻ
+
+Repo GitHub là nguồn phát hành của plugin. Kỹ năng cá nhân và hồ sơ PCB riêng không phải dữ liệu tự động đồng bộ lên repo.
+
+1. Sửa hướng dẫn trong `plugins/duhal-led-pcb/skills/duhal-led-pcb/`. Chuyển chọn lọc kinh nghiệm từ bản cá nhân; không chép đường dẫn máy, tên người, email, CAD hay tài liệu công ty vào gói công khai.
+2. Tăng cùng một version SemVer ở `plugins/duhal-led-pcb/plugin.json` và `plugins/duhal-led-pcb/.codex-plugin/plugin.json`.
+3. Chạy `python tools/package.py --version PHIEN_BAN_MOI`. Công cụ kiểm version, JSON, liên kết nội bộ, dấu hiệu dữ liệu cá nhân/tài liệu CAD và tạo ZIP/checksum trong `dist/`.
+4. Đọc diff rồi commit và push `main`. Chỉ phát hành sau yêu cầu/quyền phát hành phù hợp; cập nhật cục bộ chưa phải phát hành.
+5. Máy đã bật lịch sẽ fetch nhánh `main` và refresh plugin ở lần kiểm tra kế tiếp. Có thể chạy `Update.ps1` ngay để kiểm thử. Mở chat mới, thử các ca kiểm bên dưới.
+
+ZIP trong `dist/` có manifest ở root, phục vụ lưu trữ/chia sẻ thủ công. Cơ chế cập nhật GitHub dùng source marketplace trong repo, không phụ thuộc ZIP. Không sửa trực tiếp cache plugin đã cài vì lần cập nhật sau sẽ thay nó.
+
+## Ca kiểm trước phát hành
+
+- Board mới chưa có kích thước: phải hỏi dữ liệu thật, không mặc định cấu hình board cũ.
+- Người dùng nói mỗi tầngP LED song song chung hai đầu: đúngS+1 net nếu không có linh kiện phụ; không đổi thànhP chuỗi độc lập.
+- Khe đạt nhưng cổ mạch chưa đạt: hình và báo cáo phải nêu phần chưa đạt.
+- Pad nguồn4×6 hai ô: phân biệt bao toàn footprint với kích thước từng ô; không scale footprint LED.
+- Đổi guide/đầu vít: hỏi lựa chọn mới khi vượt phạm vi đã duyệt; không coi lời khen hình là duyệt thông số chưa đạt.
+
+Tự cập nhật đồng bộ **bản đã phát hành**, không chứng nhận chất lượng điện, nhiệt hay sản xuất của một layout.

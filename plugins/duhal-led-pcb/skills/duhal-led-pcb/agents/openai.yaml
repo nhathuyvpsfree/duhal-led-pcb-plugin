@@ -1,0 +1,4 @@
+interface:
+  display_name: "DUHAL PCB LED"
+  short_description: "Hỏi đầu vào, bố trí LED và kiểm đường mạch TOP"
+  default_prompt: "Dùng $duhal-led-pcb để đọc CAD, hỏi phần còn thiếu, bố trí LED và đi TOP rộng ôm pad; kiểm cả khe lẫn cổ mạch, trình bày chỗ chưa đạt trước khi chốt."

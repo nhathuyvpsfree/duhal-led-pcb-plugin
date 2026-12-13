@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+dist/
+.test-work/
+*.log
+*.dwg
+*.dxf
+*.pdf
+*.docx
+*.xlsx
+.env

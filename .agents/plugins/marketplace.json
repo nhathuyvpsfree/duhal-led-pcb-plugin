@@ -1,0 +1,20 @@
+{
+  "name": "duhal-pcb",
+  "interface": {
+    "displayName": "DUHAL PCB Plugins"
+  },
+  "plugins": [
+    {
+      "name": "duhal-led-pcb",
+      "source": {
+        "source": "local",
+        "path": "./plugins/duhal-led-pcb"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
